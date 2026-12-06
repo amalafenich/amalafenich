@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" font-family="Consolas, Menlo, 'Courier New', monospace">
+<rect width="1000" height="340" rx="16" fill="#0b1026"/><rect width="1000" height="44" rx="16" fill="#18235a"/><rect y="28" width="1000" height="16" fill="#18235a"/>
+<circle cx="28" cy="22" r="7" fill="#ff5f57"/><circle cx="52" cy="22" r="7" fill="#febc2e"/><circle cx="76" cy="22" r="7" fill="#28c840"/>
+<text x="500" y="27" text-anchor="middle" font-size="14" fill="#b8c1ec" font-family="Segoe UI, Arial, sans-serif">amal@portfolio: ~</text>
+<clipPath id="c00"><rect x="44" y="96.0" width="0" height="30"><animate attributeName="width" from="0" to="93" begin="0.00s" dur="0.56s" fill="freeze"/></rect></clipPath>
+<text x="44" y="118.0" font-size="18" fill="#e8ecff" clip-path="url(#c00)" xml:space="preserve"><tspan fill="#2dd4bf">$ </tspan>whoami</text>
+<clipPath id="c01"><rect x="44" y="124.0" width="0" height="30"><animate attributeName="width" from="0" to="475" begin="0.81s" dur="0.86s" fill="freeze"/></rect></clipPath>
+<text x="44" y="146.0" font-size="18" fill="#ffd84a" clip-path="url(#c01)" xml:space="preserve">amal_afenich · ENSA Tétouan · Big Data &amp; AI</text>
+<clipPath id="c10"><rect x="44" y="158.0" width="0" height="30"><animate attributeName="width" from="0" to="213" begin="2.17s" dur="1.33s" fill="freeze"/></rect></clipPath>
+<text x="44" y="180.0" font-size="18" fill="#e8ecff" clip-path="url(#c10)" xml:space="preserve"><tspan fill="#2dd4bf">$ </tspan>cat what_i_do.txt</text>
+<clipPath id="c11"><rect x="44" y="186.0" width="0" height="30"><animate attributeName="width" from="0" to="486" begin="3.75s" dur="0.88s" fill="freeze"/></rect></clipPath>
+<text x="44" y="208.0" font-size="18" fill="#ffd84a" clip-path="url(#c11)" xml:space="preserve">raw data -&gt; models -&gt; apps people actually use</text>
+<clipPath id="c20"><rect x="44" y="220.0" width="0" height="30"><animate attributeName="width" from="0" to="268" begin="5.13s" dur="1.68s" fill="freeze"/></rect></clipPath>
+<text x="44" y="242.0" font-size="18" fill="#e8ecff" clip-path="url(#c20)" xml:space="preserve"><tspan fill="#2dd4bf">$ </tspan>python availability.py</text>
+<clipPath id="c21"><rect x="44" y="248.0" width="0" height="30"><animate attributeName="width" from="0" to="693" begin="7.06s" dur="1.26s" fill="freeze"/></rect></clipPath>
+<text x="44" y="270.0" font-size="18" fill="#ffd84a" clip-path="url(#c21)" xml:space="preserve">{"internship": "PFE", "start": "2027-01", "open_to_work": True}</text>
+<rect x="65.8" y="287" width="11" height="22" fill="#2dd4bf"><animate attributeName="opacity" values="1;0;1" dur="1s" begin="8.82s" repeatCount="indefinite"/></rect><text x="44" y="304" font-size="18" fill="#2dd4bf">$</text>
+</svg>

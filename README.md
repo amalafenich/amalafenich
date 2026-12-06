@@ -19,7 +19,6 @@
 <tr>
 <td width="33%" align="center">🎓<br/><b>Final-year engineering student</b><br/>Big Data &amp; AI · ENSA Tétouan</td>
 <td width="33%" align="center">🔎<br/><b>Looking for a PFE internship</b><br/>January 2027 · Data Science, ML Engineering, MLOps, Data Engineering</td>
-<td width="33%" align="center">🚀<br/><b>Hands-on with the full cycle</b><br/>Data → Model → API → Monitoring</td>
 </tr>
 </table>
 

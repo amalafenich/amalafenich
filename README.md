@@ -8,9 +8,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amal%20Afenich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amal-afenich-17257a2a8/)
 [![Email](https://img.shields.io/badge/Email-afenichamal15@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:afenichamal15@gmail.com)
 
-</div>
+<br/><br/>
 
-<br/>
+<img src="assets/terminal.svg" alt="Terminal: whoami, what I do, availability" width="85%"/>
+
+</div>
 
 > **I turn raw data into models and applications people can actually use.**
 > I like to follow a project end to end, from data collection to deployment, and to understand *why* a model works, not just that it works.
@@ -25,11 +27,28 @@
 
 ---
 
+## 🧾 Model card: `amal-v2027`
+
+*Because a profile should be documented like a good model.*
+
+| | |
+|---|---|
+| **Task** | End-to-end Data &amp; AI projects: from raw data to a deployed application |
+| **Architecture** | Engineering cycle in Big Data &amp; Artificial Intelligence, ENSA Tétouan |
+| **Pre-training** | Mathematics, algorithms and programming (preparatory cycle 2AP) · Baccalauréat in Physical Sciences, Very Good honors |
+| **Fine-tuning** | MLOps internship at Smartovate: Azure ML, MLflow, CI/CD, A/B testing |
+| **Intended use** | PFE internship starting **January 2027** in Data Science, ML Engineering, MLOps or Data Engineering |
+| **Strengths** | Following a project end to end · explaining *why* a model works · shipping things people can use |
+| **Known limitations** | Cannot leave a messy dataset alone until it is clean |
+| **License** | Open to collaboration |
+
+---
+
 ## ⭐ Featured project: MLOps pipeline on Azure
 
 *PFA internship at **Smartovate** · July – August 2026*
 
-<img src="assets/mlops-pipeline.svg" alt="MLOps pipeline: data, training, MLflow tracking, GitHub Actions CI/CD, Azure ML endpoint, A/B testing 80/20" width="100%"/>
+`Azure Machine Learning` `Scikit-learn` `MLflow` `GitHub Actions` `REST API` `A/B testing`
 
 - **Automated training** of a regression model (Scikit-learn) with Azure Machine Learning
 - **Experiment tracking and model versioning** with MLflow
@@ -81,16 +100,6 @@ Real-time waste detection and classification with computer vision: a custom-trai
 </td>
 </tr>
 </table>
-
----
-
-## 🎓 Background
-
-| Period | Program |
-|---|---|
-| 2024 – now | **ENSA Tétouan**, Big Data &amp; Artificial Intelligence (engineering cycle) |
-| 2022 – 2024 | **ENSA Tétouan**, Preparatory Cycle (2AP) |
-| 2022 | **Baccalauréat in Physical Sciences**, Very Good honors (Mention Très Bien) |
 
 ---
 

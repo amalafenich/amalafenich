@@ -15,13 +15,6 @@
 > **I turn raw data into models and applications people can actually use.**
 > I like to follow a project end to end, from data collection to deployment, and to understand *why* a model works, not just that it works.
 
-<table>
-<tr>
-<td width="33%" align="center">🎓<br/><b>Final-year engineering student</b><br/>Big Data &amp; AI · ENSA Tétouan</td>
-<td width="33%" align="center">🔎<br/><b>Looking for a PFE internship</b><br/>January 2027 · Data Science, ML Engineering, MLOps, Data Engineering</td>
-</tr>
-</table>
-
 ---
 
 ## ⭐ Featured project: MLOps pipeline on Azure

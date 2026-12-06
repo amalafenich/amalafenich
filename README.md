@@ -1,103 +1,108 @@
-# Amal Afenich
+<div align="center">
 
-Final-year engineering student in Big Data and Artificial Intelligence at ENSA Tétouan.
+<img src="assets/banner.svg" alt="Amal Afenich — Data Science, Machine Learning, MLOps" width="100%"/>
 
-I turn raw data into models and applications people can actually use. What drives me: following a project end to end, from data collection to deployment, and understanding why a model works, not just that it works.
+<br/>
 
-**I am looking for a final-year project (PFE) internship starting January 2027** in Data Science, Machine Learning Engineering, MLOps or Data Engineering.
+[![Portfolio](https://img.shields.io/badge/Portfolio-amalafenich.github.io-0b1026?style=for-the-badge&logo=githubpages&logoColor=2dd4bf)](https://amalafenich.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amal%20Afenich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amal-afenich-17257a2a8/)
+[![Email](https://img.shields.io/badge/Email-afenichamal15@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:afenichamal15@gmail.com)
 
-Portfolio: [amalafenich.github.io](https://amalafenich.github.io)
+</div>
 
----
+<br/>
 
-## Background
+> **I turn raw data into models and applications people can actually use.**
+> I like to follow a project end to end, from data collection to deployment, and to understand *why* a model works, not just that it works.
 
->
-> ### ENSA TÉTOUAN — Big Data & Artificial Intelligence (2024 — PRESENT)
->
-> Advanced engineering training centered on end-to-end Data & AI systems: data engineering, databases, analytics, machine learning, distributed processing, APIs and intelligent applications, through project-based work.
-
->
-> ### ENSA TÉTOUAN - Preparatory Cycle (2AP) (2022 — 2024)
->
-> A rigorous scientific and technical foundation built around mathematics, algorithms, programming and problem-solving, to acquire the analytical depth required for the Big Data & AI engineering cycle.
->
-> ### Baccalauréat in Physical Sciences — Very Good Honors (2022)
->
-> Diploma obtained with Very Good honors (Mention Très Bien) at LYCÉE MED BEN EL HASSAN EL OUAZZANI · KHÉMISSET
-
----
-## Professional Experience
-
-**PFA Internship, Smartovate** (July - August 2026)
-*MLOps pipeline on Azure Machine Learning*
-
-- Automated the training pipeline of a regression model (Scikit-learn) with Azure Machine Learning
-- Experiment tracking and model versioning with MLflow
-- CI/CD with GitHub Actions and model deployment as a REST API via an Azure ML endpoint
-- A/B testing between a champion model (80%) and a challenger (20%)
-
-Source code: [mlops-california-housing](https://github.com/amalafenich/mlops-california-housing)
+<table>
+<tr>
+<td width="33%" align="center">🎓<br/><b>Final-year engineering student</b><br/>Big Data &amp; AI · ENSA Tétouan</td>
+<td width="33%" align="center">🔎<br/><b>Looking for a PFE internship</b><br/>January 2027 · Data Science, ML Engineering, MLOps, Data Engineering</td>
+<td width="33%" align="center">🚀<br/><b>Hands-on with the full cycle</b><br/>Data → Model → API → Monitoring</td>
+</tr>
+</table>
 
 ---
 
-## Technical Skills
+## ⭐ Featured project: MLOps pipeline on Azure
 
-**Programming and Databases**  
-Python · SQL · Oracle SQL · MongoDB · SQLite 
+*PFA internship at **Smartovate** · July – August 2026*
 
-**Data Engineering**  
-Kafka · Spark / PySpark · InfluxDB · ETL  · Web scraping
+<img src="assets/mlops-pipeline.svg" alt="MLOps pipeline: data, training, MLflow tracking, GitHub Actions CI/CD, Azure ML endpoint, A/B testing 80/20" width="100%"/>
 
-**Artificial Intelligence**  
-Machine Learning · Deep Learning · NLP · Computer Vision · MLOps
+- **Automated training** of a regression model (Scikit-learn) with Azure Machine Learning
+- **Experiment tracking and model versioning** with MLflow
+- **CI/CD** with GitHub Actions, and deployment as a **REST API** on an Azure ML endpoint
+- **A/B testing**: champion model on 80% of the traffic, challenger on 20%
 
-**Frameworks and Models**  
-Scikit-learn · TensorFlow / Keras · CNN ·YOLO · OpenCV · MediaPipe
-
-**Analytics and Business Intelligence**  
-Power BI · Tableau · Pandas · NumPy · Matplotlib · Streamlit · Grafana
-
-**Backend, DevOps and Cloud**  
-FastAPI · REST API · Docker · Azure Machine Learning · MLflow · Azure Container Registry · GitHub Actions · CI/CD · Git and GitHub
-
-## Other Projects (source code not published)
-
-### AquaMaroc: water stress monitoring
-
-Platform for monitoring water stress in Morocco using climate, hydrological and satellite data. It provides indicators and region-by-region visualization.
-- Environmental data from several sources
-- Indicators and predictive modeling
-- Visualization interface by region
-
-**Technologies used:** *Python, Machine Learning, NLP, React, TypeScript, SQLite, Prisma*
-
-### Smart Waste Bin
-
-System for real-time waste detection and classification using computer vision. A YOLO model recognizes several waste categories.
-- Dataset creation and image annotation
-- YOLO model training
-- Real-time detection
-
-**Technologies used:** *Python, YOLO, OpenCV*
+[![Source code](https://img.shields.io/badge/Source%20code-mlops--california--housing-181717?style=for-the-badge&logo=github)](https://github.com/amalafenich/mlops-california-housing)
 
 ---
 
-## 📊 My GitHub Activity
+## 🛠️ Tech stack
 
-I share my projects, experiments and hands-on work around **Data and Artificial Intelligence** here.
+**Languages & databases**<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/> <img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 
-> *Learning, building, and continuously improving.* 🚀
+**Data engineering**<br>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka"/> <img src="https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Spark"/> <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/> <img src="https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white" alt="InfluxDB"/> <img src="https://img.shields.io/badge/ETL-6b7280?style=for-the-badge&logo=databricks&logoColor=white" alt="ETL"/> <img src="https://img.shields.io/badge/Web%20scraping-6b7280?style=for-the-badge&logo=scrapy&logoColor=white" alt="Web scraping"/>
+
+**AI & machine learning**<br>
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/> <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLO"/> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe"/> <img src="https://img.shields.io/badge/NLP-6b7280?style=for-the-badge&logo=huggingface&logoColor=white" alt="NLP"/>
+
+**MLOps, backend & cloud**<br>
+<img src="https://img.shields.io/badge/Azure%20ML-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure ML"/> <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+
+**Analytics & BI**<br>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/> <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/> <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
 
 ---
 
-## 📫 Contact Me
+## 🧪 More projects *(source code not published)*
 
-* 💼 **LinkedIn:** https://www.linkedin.com/in/amal-afenich-17257a2a8/
-* 📧 **Email:** afenichamal15@gmail.com
-* 💻 **GitHub:** https://github.com/amalafenich
-* 🌐 **Portfolio:** https://amalafenich.github.io
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💧 AquaMaroc
+Water stress monitoring in Morocco, built from climate, hydrological and satellite data, with indicators and a region-by-region map.
+
+`Python` `Machine Learning` `NLP` `React` `TypeScript` `SQLite` `Prisma`
+
+</td>
+<td width="50%" valign="top">
+
+### ♻️ Smart Waste Bin
+Real-time waste detection and classification with computer vision: a custom-trained YOLO model recognizes several waste categories.
+
+`Python` `YOLO` `OpenCV`
+
+</td>
+</tr>
+</table>
 
 ---
 
-⭐ **Thanks for visiting my profile!**
+## 🎓 Background
+
+| Period | Program |
+|---|---|
+| 2024 – now | **ENSA Tétouan**, Big Data &amp; Artificial Intelligence (engineering cycle) |
+| 2022 – 2024 | **ENSA Tétouan**, Preparatory Cycle (2AP) |
+| 2022 | **Baccalauréat in Physical Sciences**, Very Good honors (Mention Très Bien) |
+
+---
+
+## 📊 GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=amalafenich&show_icons=true&hide_border=true&bg_color=0b1026&title_color=2dd4bf&icon_color=ffd84a&text_color=d6dcff" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amalafenich&layout=compact&hide_border=true&bg_color=0b1026&title_color=2dd4bf&text_color=d6dcff" height="165" alt="Top languages"/>
+
+<br/><br/>
+
+*Learning, building, and continuously improving.*
+
+</div>

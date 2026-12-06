@@ -61,57 +61,6 @@ Power BI · Tableau · Pandas · NumPy · Matplotlib · Streamlit · Grafana
 **Backend, DevOps and Cloud**  
 FastAPI · REST API · Docker · Azure Machine Learning · MLflow · Azure Container Registry · GitHub Actions · CI/CD · Git and GitHub
 
----
-
-## GitHub Projects
-
-### [BioSentry: early detection of drug side effects](https://github.com/amalafenich/biosentry)
-
-Platform that tracks drug side effects and raises an alert when the trend becomes abnormal. Team project (4 students) for the Web Analysis module.
-- 7 public sources collected for 513 drugs
-- Side effect extraction with BioBERT
-- 4-level alerts using three combined anomaly detectors
-
-**Technologies used:** *Python, Selenium, MongoDB, NLP, BioBERT, K-Means, HDBSCAN, Isolation Forest*
-
-### [California Housing MLOps Pipeline](https://github.com/amalafenich/mlops-california-housing)
-
-Automated chain that takes a house price prediction model from training to production on Azure. Built during my internship at Smartovate.
-- Automated training and experiment tracking with MLflow
-- Model published only if it reaches an R² of at least 0.7
-- Automatic deployment as a REST API, with two versions compared (80% / 20%)
-
-**Technologies used:** *Azure ML, MLflow, Docker, GitHub Actions, Azure Container Registry*
-
-### [Real-Time Weather Data Streaming](https://github.com/amalafenich/weather-streaming-pipeline)
-
-Real-time pipeline that retrieves weather data from two providers. The measurements are compared in Grafana dashboards.
-- Two APIs queried every 30 seconds
-- Kafka, then Spark Structured Streaming, then InfluxDB
-- The whole infrastructure starts with Docker Compose
-
-**Technologies used:** *Kafka, Spark, InfluxDB, Grafana, Docker*
-
-### [SignSense AI: sign language recognition](https://github.com/amalafenich/asl-sign-language-recognition)
-
-Web application that recognizes the American Sign Language alphabet in real time through the webcam. Academic group prototype, limited to static letters.
-- 21 hand landmarks detected with MediaPipe
-- A CNN classifies the letters from A to Z
-- Letters form sentences, which are translated and read aloud
-
-**Technologies used:** *TensorFlow, Keras, CNN, MediaPipe, FastAPI, React*
-
-### [Gesture-Controlled Game](https://github.com/amalafenich/car-game)
-
-2D dodging game controlled by hand gestures, with no keyboard or controller. The car reacts in real time in front of the webcam.
-- 4 recognized gestures, each tied to an action
-- Smooth gameplay at 60 frames per second, with random obstacles
-- A new level every 15 seconds
-
-**Technologies used:** *Python, MediaPipe, OpenCV, Pygame*
-
----
-
 ## Other Projects (source code not published)
 
 ### AquaMaroc: water stress monitoring
